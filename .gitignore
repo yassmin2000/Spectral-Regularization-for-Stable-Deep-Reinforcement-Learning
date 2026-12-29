@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+
+# Credentials
+.env
+run_wandb_setup.py
+
+# Run outputs
+wandb/
+SAC/
+tmp/
+experiment_list.txt
